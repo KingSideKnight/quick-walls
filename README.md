@@ -190,6 +190,11 @@ Foundry VTT **v13–v14**. No dependencies. No system requirements.
 Bug reports and ideas are welcome on the
 [issue tracker](https://github.com/KingSideKnight/quick-walls/issues).
 
+## Support
+
+Quick Walls is free and always will be. If it saved you an evening of clicking
+wall segments, you can [buy me a coffee](https://buymeacoffee.com/scimiter).
+
 ## License
 
 [MIT](LICENSE) © KingSideKnight
